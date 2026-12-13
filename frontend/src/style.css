@@ -1,0 +1,56 @@
+*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#e8eef8;font-family:Inter,system-ui,Segoe UI,sans-serif}.shell{max-width:1000px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:1px solid #23334b;padding-bottom:18px}.brand{display:flex;align-items:center;gap:12px}.flag{background:#166534;border-radius:10px;padding:15px;color:white}h1{font-size:22px;margin:0}small{color:#9fb0c7}nav{display:flex;gap:8px;flex-wrap:wrap}button{border:1px solid #334761;background:#17263a;color:#e8eef8;border-radius:10px;padding:10px 14px;cursor:pointer;margin:6px 6px 6px 0}button:hover{filter:brightness(1.15)}button:disabled{opacity:.4;cursor:not-allowed}.primary{background:#2563eb;border-color:#2563eb}.link{background:transparent;border:none;color:#8db7ff}.notice,.warning{padding:12px;border-radius:12px;background:#24344b;color:#c8d9ef;margin:20px 0}.warning{background:#422f17;color:#ffe0a5}main{min-height:70vh}.panel,.card{background:#121e30;border:1px solid #273b55;border-radius:18px;padding:22px;margin:18px 0}.panel{max-width:600px;margin:28px auto}h2{margin-top:0}label{display:block;margin:14px 0;color:#b9c9dd}input:not([type=radio]){display:block;width:100%;margin-top:6px;padding:12px;background:#0b1422;border:1px solid #344a66;color:white;border-radius:9px}input[type=radio]{margin-right:10px}.candidate{background:#1b2a40;border-radius:12px;padding:12px}.pill{display:inline-block;padding:5px 9px;border-radius:99px;background:#14532d;color:#bbf7d0;font-size:12px}.result{display:flex;justify-content:space-between;border-bottom:1px solid #293b53;padding:12px 0}.message{background:#163e32;color:#d1fae5;padding:14px;border-radius:12px;margin:18px 0}footer{text-align:center;color:#7e91ab;border-top:1px solid #23334b;padding:20px;font-size:13px}@media(max-width:700px){header{align-items:flex-start;flex-direction:column}.shell{padding:14px}}
+
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.stat-card {
+  background: #17263a;
+  border: 1px solid #334761;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.stat-card h3 {
+  font-size: 28px;
+  color: #60a5fa;
+  margin: 0;
+}
+
+.stat-card p {
+  color: #b9c9dd;
+}
+
+select, textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px;
+  background: #0b1422;
+  border: 1px solid #344a66;
+  color: white;
+  border-radius: 9px;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.admin-tabs button {
+  text-transform: capitalize;
+}
+
+.card small {
+  color: #9fb0c7;
+}
